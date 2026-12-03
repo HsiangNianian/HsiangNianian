@@ -1,13 +1,15 @@
 # Released projects
 
-Listing <!-- releases_count starts -->442<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->443<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.35.0](https://github.com/HsiangNianian/alcyo/releases/tag/v0.35.0) - ([46 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-02
-
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-02
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-03
 
   Unofficial swi-prolog docs for Chinese
+
+* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) - ([33 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-03
+
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.35.0](https://github.com/HsiangNianian/alcyo/releases/tag/v0.35.0) - ([46 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-02
 
 * **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.22.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.22.0) - ([70 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-01
 
@@ -20,8 +22,6 @@ Listing <!-- releases_count starts -->442<!-- releases_count ends --> releases a
 * **[sherpa-onnx](https://github.com/HsiangNianian/sherpa-onnx)**: [alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) - ([5 releases total](https://github.com/HsiangNianian/sherpa-onnx/releases))  - 2026-11-23
 
   Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
-
-* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.22](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.22) - ([32 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-11-18
 
 * **[Yapshire](https://github.com/HsiangNianian/Yapshire)**: [v0.9.1](https://github.com/HsiangNianian/Yapshire/releases/tag/v0.9.1) - ([11 releases total](https://github.com/HsiangNianian/Yapshire/releases))  - 2026-10-12
 

@@ -59,12 +59,12 @@ No AI Coding Activity Tracked This Week
 ## Recent releases
 
 <!-- recent_releases starts -->
+- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-03
+- [IntelligentMixVideo v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) · 2026-12-03
 - [alcyo Alcyo 0.35.0](https://github.com/HsiangNianian/alcyo/releases/tag/v0.35.0) · 2026-12-02
-- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-02
 - [dsh-auto-continue v0.22.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.22.0) · 2026-12-01
 - [llama.cpp alcyo-b11954-3](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-3) · 2026-11-26
 - [sherpa-onnx alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) · 2026-11-23
-- [IntelligentMixVideo v0.9.22](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.22) · 2026-11-18
 - [Yapshire v0.9.1](https://github.com/HsiangNianian/Yapshire/releases/tag/v0.9.1) · 2026-10-12
 - [DropOut dropout v0.2.0-rc.2](https://github.com/HydroRoll-Team/DropOut/releases/tag/dropout-v0.2.0-rc.2) · 2026-09-07
 - [iamai v1.0.0](https://github.com/retrofor/iamai/releases/tag/v1.0.0) · 2026-08-29
