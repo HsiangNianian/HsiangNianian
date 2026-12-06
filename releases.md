@@ -1,15 +1,15 @@
 # Released projects
 
-Listing <!-- releases_count starts -->444<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->445<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[llama.cpp](https://github.com/HsiangNianian/llama.cpp)**: [alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) - ([5 releases total](https://github.com/HsiangNianian/llama.cpp/releases))  - 2026-12-05
+
+  LLM inference in C/C++
+
 * **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-04
 
   Unofficial swi-prolog docs for Chinese
-
-* **[llama.cpp](https://github.com/HsiangNianian/llama.cpp)**: [alcyo-b11954-4](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-4) - ([4 releases total](https://github.com/HsiangNianian/llama.cpp/releases))  - 2026-12-04
-
-  LLM inference in C/C++
 
 * **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) - ([33 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-03
 
