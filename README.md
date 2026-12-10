@@ -4,8 +4,6 @@ Game developer, working at the seam between artificial intelligence and music th
 [![X / Twitter](https://img.shields.io/badge/-@HsiangNianian-57606a?logo=x&logoColor=white)](https://twitter.com/HsiangNianian)
 [![Academic](https://img.shields.io/badge/-academic.jyunko.cn-57606a?logo=googlescholar&logoColor=white)](https://academic.jyunko.cn)
 
-> On the score, we learn the theory; but only through interacting with others do we understand the music.
-
 I've always had one absurd idea — compose music in a programming language, and program in a music language.
 
 ## Projects
