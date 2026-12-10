@@ -1,19 +1,19 @@
 # Released projects
 
-Listing <!-- releases_count starts -->445<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->446<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-08
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-10
 
   Unofficial swi-prolog docs for Chinese
+
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.36.0](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.0) - ([47 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-09
 
 * **[llama.cpp](https://github.com/HsiangNianian/llama.cpp)**: [alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) - ([5 releases total](https://github.com/HsiangNianian/llama.cpp/releases))  - 2026-12-05
 
   LLM inference in C/C++
 
 * **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) - ([33 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-03
-
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.35.0](https://github.com/HsiangNianian/alcyo/releases/tag/v0.35.0) - ([46 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-02
 
 * **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.22.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.22.0) - ([70 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-01
 
