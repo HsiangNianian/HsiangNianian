@@ -8,22 +8,11 @@ Game developer, working at the seam between artificial intelligence and music th
 
 I've always had one absurd idea — compose music in a programming language, and program in a music language.
 
-## Research
-
-- **aria** — a music DSL in Rust: compose in code, program in music ([AICMUniversity](https://github.com/AICMUniversity))
-- **Interval algebra** — formalizing interval relations with category theory ([notes](https://academic.jyunko.cn/2025/02/01/Interval-Algebra.html))
-- **Compiler front-end** — from MIDI to music-theory logic
-- **Audio synthesis** — a real-time backend, targetable to WebAssembly
-- **Game engines** — formal verification through the Rust type system
-
 ## Projects
 
-- **[soon](https://github.com/HsiangNianian/soon)** — local-first terminal agent that learns your routines and predicts the next full command
-- **[iamai](https://github.com/retrofor/iamai)** — cross-platform AI agent & chatbot runtime with a Rust core and Python plugins
 - **[DropOut](https://github.com/HydroRoll-Team/DropOut)** — modern, fast Rust Minecraft launcher; a reproducible Minecraft workspace manager
 - **[GlyphWeave](https://github.com/HsiangNianian/GlyphWeave)** — infinite-canvas ASCII roguelike tilemap editor
 - **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)** — DSH Web UI plugin that auto-resumes requests interrupted by non-human causes
-- **[jev-turtle-soup](https://hgt.mmstudio.games)** - Stories from the community. An AI keeper of the truth. Your questions. Solve a mystery on your own, invite friends to a table, or write the next case
 - **[Yapshire](https://github.com/HsiangNianian/yapshire)** - A cozy pixel town to walk, jump, and chat together. Rust + Bevy, LAN and online multiplayer
 - **[LCTI](https://github.com/HsiangNianian/lcti)** — What's your soul open source license? 32 soul-searching questions, using pure algorithmic gradient scoring to match your ideal open source persona
 
