@@ -1,23 +1,23 @@
 # Released projects
 
-Listing <!-- releases_count starts -->446<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->449<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-10
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.36.2](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.2) - ([49 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-11
+
+* **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.23.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.23.0) - ([71 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-11
+
+  DSH Web UI plugin: auto-sends 「continue」 after non-human interruptions, with error classification, adaptive backoff, pause, idempotency/loop guards, resume templates, and stats—all configurable in settings UI | DSH 前端 UI 插件：非人为中断后自动发送「继续」，支持错误分类、自适应退避、暂停、幂等/循环保护、续跑模板与统计，均可在设置界面配置
+
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-11
 
   Unofficial swi-prolog docs for Chinese
-
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.36.0](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.0) - ([47 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-09
 
 * **[llama.cpp](https://github.com/HsiangNianian/llama.cpp)**: [alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) - ([5 releases total](https://github.com/HsiangNianian/llama.cpp/releases))  - 2026-12-05
 
   LLM inference in C/C++
 
 * **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) - ([33 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-03
-
-* **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.22.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.22.0) - ([70 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-01
-
-  DSH Web UI plugin: auto-sends 「continue」 after non-human interruptions, with error classification, adaptive backoff, pause, idempotency/loop guards, resume templates, and stats—all configurable in settings UI | DSH 前端 UI 插件：非人为中断后自动发送「继续」，支持错误分类、自适应退避、暂停、幂等/循环保护、续跑模板与统计，均可在设置界面配置
 
 * **[sherpa-onnx](https://github.com/HsiangNianian/sherpa-onnx)**: [alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) - ([5 releases total](https://github.com/HsiangNianian/sherpa-onnx/releases))  - 2026-11-23
 
