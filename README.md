@@ -46,9 +46,9 @@ No AI Coding Activity Tracked This Week
 ## Recent releases
 
 <!-- recent_releases starts -->
-- [alcyo Alcyo 0.36.2](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.2) · 2026-12-11
+- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-12
+- [alcyo Alcyo 0.36.3](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.3) · 2026-12-11
 - [dsh-auto-continue v0.23.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.23.0) · 2026-12-11
-- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-11
 - [llama.cpp alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) · 2026-12-05
 - [IntelligentMixVideo v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) · 2026-12-03
 - [sherpa-onnx alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) · 2026-11-23
