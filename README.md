@@ -6,43 +6,6 @@ Game developer, working at the seam between artificial intelligence and music th
 
 I've always had one absurd idea — compose music in a programming language, and program in a music language.
 
-## Projects
-
-- **[DropOut](https://github.com/HydroRoll-Team/DropOut)** — modern, fast Rust Minecraft launcher; a reproducible Minecraft workspace manager
-- **[GlyphWeave](https://github.com/HsiangNianian/GlyphWeave)** — infinite-canvas ASCII roguelike tilemap editor
-- **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)** — DSH Web UI plugin that auto-resumes requests interrupted by non-human causes
-- **[Yapshire](https://github.com/HsiangNianian/yapshire)** - A cozy pixel town to walk, jump, and chat together. Rust + Bevy, LAN and online multiplayer
-- **[LCTI](https://github.com/HsiangNianian/lcti)** — What's your soul open source license? 32 soul-searching questions, using pure algorithmic gradient scoring to match your ideal open source persona
-
-…and more in [released projects](releases.md).
-
-## This week
-
-<!--START_SECTION:waka-->
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Python                   11 mins             ████████████████████████░   94.59 % 
-Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
-
-🔥 Editors: 
-Neovim                   12 mins             █████████████████████████   100.00 % 
-
-💻 Operating System: 
-Linux                    12 mins             █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
- Last Updated on 31/10/2026 21:00:59 UTC
-<!--END_SECTION:waka-->
-
 ## Recent releases
 
 <!-- recent_releases starts -->
