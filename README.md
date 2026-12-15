@@ -1,10 +1,9 @@
-Game developer, working at the seam between artificial intelligence and music theory.
+Game developer, working at the seam between artificial intelligence and music theory.  
+I've always had one absurd idea — compose music in a programming language, and program in a music language.
 
 [![wakatime](https://wakatime.com/badge/user/67d1aacd-464b-4a54-979b-a139888cabf5.svg)](https://wakatime.com/@67d1aacd-464b-4a54-979b-a139888cabf5)
 [![X / Twitter](https://img.shields.io/badge/-@HsiangNianian-57606a?logo=x&logoColor=white)](https://twitter.com/HsiangNianian)
 [![Academic](https://img.shields.io/badge/-academic.jyunko.cn-57606a?logo=googlescholar&logoColor=white)](https://academic.jyunko.cn)
-
-I've always had one absurd idea — compose music in a programming language, and program in a music language.
 
 ## Recent releases
 
