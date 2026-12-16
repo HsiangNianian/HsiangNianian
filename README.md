@@ -8,7 +8,7 @@ I've always had one absurd idea — compose music in a programming language, and
 ## Recent releases
 
 <!-- recent_releases starts -->
-- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-15
+- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-16
 - [dsh-auto-continue v0.24.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.0) · 2026-12-14
 - [alcyo Alcyo 0.36.3](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.3) · 2026-12-11
 - [llama.cpp alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) · 2026-12-05
