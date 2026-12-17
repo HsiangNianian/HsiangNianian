@@ -8,11 +8,11 @@ I've always had one absurd idea — compose music in a programming language, and
 ## Recent releases
 
 <!-- recent_releases starts -->
-- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-16
+- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-17
+- [IntelligentMixVideo v0.9.24](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.24) · 2026-12-17
 - [dsh-auto-continue v0.24.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.0) · 2026-12-14
 - [alcyo Alcyo 0.36.3](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.3) · 2026-12-11
 - [llama.cpp alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) · 2026-12-05
-- [IntelligentMixVideo v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) · 2026-12-03
 - [sherpa-onnx alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) · 2026-11-23
 - [Yapshire v0.9.1](https://github.com/HsiangNianian/Yapshire/releases/tag/v0.9.1) · 2026-10-12
 - [DropOut dropout v0.2.0-rc.2](https://github.com/HydroRoll-Team/DropOut/releases/tag/dropout-v0.2.0-rc.2) · 2026-09-07

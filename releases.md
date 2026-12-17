@@ -1,11 +1,13 @@
 # Released projects
 
-Listing <!-- releases_count starts -->451<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->452<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-16
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-17
 
   Unofficial swi-prolog docs for Chinese
+
+* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.24](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.24) - ([34 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-17
 
 * **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.24.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.0) - ([72 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-14
 
@@ -16,8 +18,6 @@ Listing <!-- releases_count starts -->451<!-- releases_count ends --> releases a
 * **[llama.cpp](https://github.com/HsiangNianian/llama.cpp)**: [alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) - ([5 releases total](https://github.com/HsiangNianian/llama.cpp/releases))  - 2026-12-05
 
   LLM inference in C/C++
-
-* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.23](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.23) - ([33 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-03
 
 * **[sherpa-onnx](https://github.com/HsiangNianian/sherpa-onnx)**: [alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) - ([5 releases total](https://github.com/HsiangNianian/sherpa-onnx/releases))  - 2026-11-23
 
