@@ -1,19 +1,19 @@
 # Released projects
 
-Listing <!-- releases_count starts -->452<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->455<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-17
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.36.4](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.4) - ([51 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-18
+
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-18
 
   Unofficial swi-prolog docs for Chinese
 
-* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.24](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.24) - ([34 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-17
+* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.25](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.25) - ([35 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-18
 
-* **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.24.0](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.0) - ([72 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-14
+* **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.24.1](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.1) - ([73 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-18
 
   DSH Web UI plugin: auto-sends 「continue」 after non-human interruptions, with error classification, adaptive backoff, pause, idempotency/loop guards, resume templates, and stats—all configurable in settings UI | DSH 前端 UI 插件：非人为中断后自动发送「继续」，支持错误分类、自适应退避、暂停、幂等/循环保护、续跑模板与统计，均可在设置界面配置
-
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.36.3](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.3) - ([50 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-11
 
 * **[llama.cpp](https://github.com/HsiangNianian/llama.cpp)**: [alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) - ([5 releases total](https://github.com/HsiangNianian/llama.cpp/releases))  - 2026-12-05
 
