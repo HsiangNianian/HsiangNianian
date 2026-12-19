@@ -1,9 +1,9 @@
 # Released projects
 
-Listing <!-- releases_count starts -->455<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->460<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 0.36.4](https://github.com/HsiangNianian/alcyo/releases/tag/v0.36.4) - ([51 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-18
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.0-rc.2](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.0-rc.2) - ([56 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-19
 
 * **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-18
 
