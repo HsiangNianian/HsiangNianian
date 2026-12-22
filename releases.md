@@ -1,15 +1,15 @@
 # Released projects
 
-Listing <!-- releases_count starts -->463<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->464<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.0](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.0) - ([59 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-20
-
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-18
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-21
 
   Unofficial swi-prolog docs for Chinese
 
-* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.25](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.25) - ([35 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-18
+* **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.26](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.26) - ([36 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-21
+
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.0](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.0) - ([59 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-20
 
 * **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)**: [v0.24.1](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.1) - ([73 releases total](https://github.com/HsiangNianian/dsh-auto-continue/releases))  - 2026-12-18
 
