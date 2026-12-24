@@ -1,11 +1,11 @@
 # Released projects
 
-Listing <!-- releases_count starts -->471<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->486<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.5](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.5) - ([64 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-23
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.20](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.20) - ([79 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-24
 
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-23
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-24
 
   Unofficial swi-prolog docs for Chinese
 

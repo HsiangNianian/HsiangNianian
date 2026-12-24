@@ -8,8 +8,8 @@ I've always had one absurd idea — compose music in a programming language, and
 ## Recent releases
 
 <!-- recent_releases starts -->
-- [alcyo Alcyo 1.0.5](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.5) · 2026-12-23
-- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-23
+- [alcyo Alcyo 1.0.20](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.20) · 2026-12-24
+- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-24
 - [IntelligentMixVideo v0.9.28](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.28) · 2026-12-23
 - [dsh-auto-continue v0.24.1](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.1) · 2026-12-18
 - [llama.cpp alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) · 2026-12-05
