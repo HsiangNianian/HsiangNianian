@@ -8,10 +8,10 @@ I've always had one absurd idea — compose music in a programming language, and
 ## Recent releases
 
 <!-- recent_releases starts -->
-- [alcyo Alcyo 1.0.20](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.20) · 2026-12-24
-- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-24
-- [IntelligentMixVideo v0.9.28](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.28) · 2026-12-23
-- [dsh-auto-continue v0.24.1](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.1) · 2026-12-18
+- [swi-prolog-docs nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly) · 2026-12-25
+- [alcyo Alcyo 1.0.26](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.26) · 2026-12-25
+- [IntelligentMixVideo v0.9.29](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.29) · 2026-12-25
+- [dsh-auto-continue v0.24.2](https://github.com/HsiangNianian/dsh-auto-continue/releases/tag/v0.24.2) · 2026-12-25
 - [llama.cpp alcyo-b11954-5](https://github.com/HsiangNianian/llama.cpp/releases/tag/alcyo-b11954-5) · 2026-12-05
 - [sherpa-onnx alcyo-2.0.1-4](https://github.com/HsiangNianian/sherpa-onnx/releases/tag/alcyo-2.0.1-4) · 2026-11-23
 - [Yapshire v0.9.1](https://github.com/HsiangNianian/Yapshire/releases/tag/v0.9.1) · 2026-10-12
