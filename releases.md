@@ -1,13 +1,13 @@
 # Released projects
 
-Listing <!-- releases_count starts -->504<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->508<!-- releases_count ends --> releases across <!-- project_count starts -->35<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.36](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.36) - ([95 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-27
-
-* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-25
+* **[swi-prolog-docs](https://github.com/HsiangNianian/swi-prolog-docs)**: [nightly](https://github.com/HsiangNianian/swi-prolog-docs/releases/tag/nightly)  - 2026-12-28
 
   Unofficial swi-prolog docs for Chinese
+
+* **[alcyo](https://github.com/HsiangNianian/alcyo)**: [Alcyo 1.0.40](https://github.com/HsiangNianian/alcyo/releases/tag/v1.0.40) - ([99 releases total](https://github.com/HsiangNianian/alcyo/releases))  - 2026-12-28
 
 * **[IntelligentMixVideo](https://github.com/HsiangNianian/IntelligentMixVideo)**: [v0.9.29](https://github.com/HsiangNianian/IntelligentMixVideo/releases/tag/v0.9.29) - ([39 releases total](https://github.com/HsiangNianian/IntelligentMixVideo/releases))  - 2026-12-25
 
